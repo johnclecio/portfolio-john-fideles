@@ -3,8 +3,9 @@ import type { ComponentType, SVGProps } from "react";
 import styles from "./Navbar.module.css";
 import UserIcon from "@/components/Icons/UserIcon";
 import ProjectsIcon from "@/components/Icons/ProjectsIcon";
-import SkillsIcon from "../Icons/SkillsIcon";
-import ContactIcon from "../Icons/ContactIcon";
+import SkillsIcon from "@/components/Icons/SkillsIcon";
+import ContactIcon from "@/components/Icons/ContactIcon";
+import HomeIcon from "../Icons/HomeIcon";
 
 type NavItem = {
   label: string;
@@ -13,10 +14,11 @@ type NavItem = {
 };
 
 const navItems: NavItem[] = [
-  { label: "Sobre Mim", href: "#sobre", icon: UserIcon },
-  { label: "Projeto", href: "#projeto", icon: ProjectsIcon},
-  { label: "Habilidade", href: "#habilidade", icon: SkillsIcon},
-  { label: "Contato", href: "#contact", icon: ContactIcon},
+  { label: "Home", href: "/", icon: HomeIcon},
+  { label: "Sobre Mim", href: "/sobre", icon: UserIcon },
+  { label: "Projeto", href: "/projeto", icon: ProjectsIcon},
+  { label: "Habilidade", href: "/habilidade", icon: SkillsIcon},
+  { label: "Contato", href: "/contato", icon: ContactIcon},
   // os outros três entram aqui quando você criar os ícones deles
 ];
 
