@@ -43,7 +43,7 @@ a {
   text-decoration: none;
 }
 main {
-  padding-bottom: var(--navbar-height);
+  padding: 24px 20px var(--navbar-height);
 }
 
 @media (prefers-color-scheme: dark) {
