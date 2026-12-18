@@ -50,6 +50,8 @@ main {
   html {
     color-scheme: dark;
   }
+}
+  @media (min-width: 768px) {
   main {
     padding-top: var(--navbar-height);
     padding-bottom: 0;
