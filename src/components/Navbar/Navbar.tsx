@@ -1,0 +1,43 @@
+
+import type { ComponentType, SVGProps } from "react";
+import styles from "./Navbar.module.css";
+import UserIcon from "@/components/Icons/UserIcon";
+import ProjectsIcon from "@/components/Icons/ProjectsIcon";
+import SkillsIcon from "@/components/Icons/SkillsIcon";
+import ContactIcon from "@/components/Icons/ContactIcon";
+import HomeIcon from "../Icons/HomeIcon";
+
+type NavItem = {
+  label: string;
+  href: string;
+  icon: ComponentType<SVGProps<SVGSVGElement>>;
+};
+
+const navItems: NavItem[] = [
+  { label: "Home", href: "/", icon: HomeIcon},
+  { label: "Sobre Mim", href: "/sobre", icon: UserIcon },
+  { label: "Projeto", href: "/projeto", icon: ProjectsIcon},
+  { label: "Habilidade", href: "/habilidade", icon: SkillsIcon},
+  { label: "Contato", href: "/contato", icon: ContactIcon},
+  // os outros três entram aqui quando você criar os ícones deles
+];
+
+export default function Navbar() {
+  return (
+    <nav className={styles.nav} aria-label="Navegação principal">
+      <ul className={styles.ul}>
+        {navItems.map((item) => {
+          const Icone = item.icon;
+          return (
+            <li key={item.href}>
+              <a href={item.href} className={styles.link}>
+                <Icone className={styles.lucide} />
+                <span className={styles.span}>{item.label}</span>
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </nav>
+  );
+}   

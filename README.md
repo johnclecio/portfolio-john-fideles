@@ -26,19 +26,45 @@ npm run dev
 
 Depois, abra http://localhost:3000 no navegador.
 
+
+
+
+## Rotas
+
+| Rota | Página |
+|---|---|
+| `/` | Início |
+| `/sobre` | Sobre Mim |
+| `/projetos` | Projetos |
+| `/habilidades` | Habilidades |
+| `/contato` | Contato |
+
+> O conteúdo das páginas ainda é provisório.
+
 ## Estrutura de pastas
 
+```
 src/
-├── app/            # rotas e layout (App Router)
+├── app/                 # rotas (uma pasta por página) e layout
+│   ├── sobre/
+│   ├── projetos/
+│   ├── habilidades/
+│   └── contato/
 └── components/
-    ├── Icons/      # componente base Icon e ícones SVG
-    └── Navbar/     # barra de navegação (componente + CSS Module)
+    ├── Icons/           # componente base Icon e ícones SVG
+    ├── Navbar/          # barra de navegação (componente + CSS Module)
+    └── Sobre/
+    └── Projetos/
+    └── Habilidades/
+    └── Contato/
+```
 
 ## Navegação
 
-- Barra fixa: na parte de baixo no celular e no topo a partir de 768px
+- Barra fixa no layout, presente em todas as páginas
+- Embaixo no celular e no topo a partir de 768px
 - Só ícones no celular; ícone e texto no desktop
-- Texto continua acessível para leitores de tela no celular
+- Texto acessível para leitores de tela no celular
 
 ## Fluxo de trabalho
 
@@ -52,8 +78,9 @@ src/
 
 - [x] Estrutura inicial do projeto
 - [x] Quadro no GitHub Projects
-- [ ] Navbar responsiva com ícones (em andamento)
-- [ ] Seções: Sobre Mim, Projetos, Habilidades e Contato
+- [x] Navegação entre páginas (navbar responsiva com ícones)
+- [ ] Navbar: item ativo e efeito de vidro
+- [ ] Conteúdo das páginas: Início, Sobre Mim, Projetos, Habilidades e Contato
 - [ ] Integração com a API do GitHub
 - [ ] Deploy
 - [ ] Otimização de performance (Lighthouse)
