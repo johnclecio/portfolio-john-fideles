@@ -20,8 +20,12 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body>{children}
+    <html lang="pt-br" className={`${geistSans.variable} ${geistMono.variable}`}>
+      <body>
+        <main>
+
+        {children}
+        </main>
         <Navbar/>
       </body>
     </html>

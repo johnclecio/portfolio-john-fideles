@@ -1,6 +1,7 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --navbar-height: 96px;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -41,9 +42,16 @@ a {
   color: inherit;
   text-decoration: none;
 }
+main {
+  padding-bottom: var(--navbar-height);
+}
 
 @media (prefers-color-scheme: dark) {
   html {
     color-scheme: dark;
+  }
+  main {
+    padding-top: var(--navbar-height);
+    padding-bottom: 0;
   }
 }
