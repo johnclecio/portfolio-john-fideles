@@ -15,6 +15,12 @@
     left: 50%;
     transform: translateX(-50%); 
     z-index: 100;
+    animation: brilhoNav 3.5s ease-in-out infinite;
+}
+
+@keyframes brilhoNav {
+  0%, 100% { box-shadow: 0 0 12px rgba(124, 58, 237, 0.25); }
+  50% { box-shadow: 0 0 24px rgba(124, 58, 237, 0.45); }
 }
 .ul {
     display: flex;
@@ -56,6 +62,12 @@
 .link:hover{
     text-decoration-color: var(--roxo);
     
+}
+.ativo {
+  background: linear-gradient(90deg, var(--roxo), var(--azul));
+  color: white;
+  border-radius: 999px;
+  
 }
 
 
