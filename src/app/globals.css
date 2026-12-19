@@ -1,13 +1,16 @@
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f8f7fc;
+  --foreground: #171321;
   --navbar-height: 96px;
+  --roxo: #7c3aed;
+  --azul: #2563eb;
+  --rosa: #db2777;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #db4848;
-    --foreground: #ededed;
+    --background: #070510;
+    --foreground: #ededf5;
   }
 }
 
@@ -27,9 +30,12 @@ body {
   flex-direction: column;
   color: var(--foreground);
   background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--fonte-texto), Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+h1, h2, h3 {
+  font-family: var(--fonte-titulo), sans-serif;
 }
 
 * {

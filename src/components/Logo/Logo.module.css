@@ -1,0 +1,36 @@
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--fonte-titulo), sans-serif;
+}
+
+.nome{
+    display: flex;
+    flex-direction: column ;
+    line-height: 1.1;
+    background-clip: text;
+}
+.sobrenome {
+  background: linear-gradient(90deg, #7c3aed, #2563eb);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: bold;
+}
+
+.icone {
+  width: 40px;
+  height: 40px;
+}
+
+@media (max-width: 767px) {
+  .nome{
+    display: none;
+  }
+  .icone {
+    width: 32px;
+    height: 32px;
+  }
+}

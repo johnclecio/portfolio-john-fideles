@@ -1,11 +1,12 @@
 
 import type { ComponentType, SVGProps } from "react";
-import styles from "./Navbar.module.css";
+import styles from "@/components/Navbar/Navbar.module.css";
 import UserIcon from "@/components/Icons/UserIcon";
 import ProjectsIcon from "@/components/Icons/ProjectsIcon";
 import SkillsIcon from "@/components/Icons/SkillsIcon";
 import ContactIcon from "@/components/Icons/ContactIcon";
-import HomeIcon from "../Icons/HomeIcon";
+import HomeIcon from "@/components/Icons/HomeIcon";
+import Logo from "@/components/Logo/Logo";
 
 type NavItem = {
   label: string;
@@ -14,6 +15,7 @@ type NavItem = {
 };
 
 const navItems: NavItem[] = [
+  
   { label: "Home", href: "/", icon: HomeIcon},
   { label: "Sobre Mim", href: "/sobre", icon: UserIcon },
   { label: "Projeto", href: "/projeto", icon: ProjectsIcon},
@@ -25,6 +27,7 @@ const navItems: NavItem[] = [
 export default function Navbar() {
   return (
     <nav className={styles.nav} aria-label="Navegação principal">
+      <Logo />
       <ul className={styles.ul}>
         {navItems.map((item) => {
           const Icone = item.icon;

@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
-import "./globals.css";
+import { Orbitron, Space_Grotesk } from "next/font/google";
+import "@/app/globals.css";
 import Navbar from "@/components/Navbar/Navbar";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const orbitron = Orbitron({ 
+  subsets: ["latin"], 
+  variable: "--fonte-titulo", 
+});
+const spaceGrotesk = Space_Grotesk({ 
+  subsets: ["latin"], 
+  variable: "--fonte-texto" ,
 });
 
 export const metadata: Metadata = {
@@ -20,13 +20,13 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="pt-br" className={`${geistSans.variable} ${geistMono.variable}`}>
+    <html lang="pt-br" className={`${spaceGrotesk.variable} ${orbitron.variable}`}>
       <body>
         <main>
 
         {children}
         </main>
-        <Navbar/>
+        <Navbar />
       </body>
     </html>
   );
