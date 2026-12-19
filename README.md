@@ -57,6 +57,7 @@ src/
     └── Projetos/
     └── Habilidades/
     └── Contato/
+    ├── Logo/            # logo JF em SVG (componente + CSS Module)
 ```
 
 ## Navegação
@@ -65,6 +66,8 @@ src/
 - Embaixo no celular e no topo a partir de 768px
 - Só ícones no celular; ícone e texto no desktop
 - Texto acessível para leitores de tela no celular
+- Logo JF em SVG com nome em gradiente; no celular, só o símbolo
+- Tema dark e fontes futuristas (Orbitron nos títulos e links, Space Grotesk no texto)
 
 ## Fluxo de trabalho
 
@@ -79,6 +82,7 @@ src/
 - [x] Estrutura inicial do projeto
 - [x] Quadro no GitHub Projects
 - [x] Navegação entre páginas (navbar responsiva com ícones)
+- [x] Logo JF, tema dark e fontes futuristas
 - [ ] Navbar: item ativo e efeito de vidro
 - [ ] Conteúdo das páginas: Início, Sobre Mim, Projetos, Habilidades e Contato
 - [ ] Integração com a API do GitHub
