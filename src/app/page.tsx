@@ -29,7 +29,7 @@ export default function Home() {
             <div className={styles.heroCenter}>
                 <Image className={styles.heroPerfil} src="/eu.png" alt="John Fideles de terno" width={369} height={1232} />
                 <ul>
-                    <li className={`${styles.badge} ${styles.badgeNext}}`}>
+                    <li className={`${styles.badge} ${styles.badgeNext}`}>
                         <Image src="/icons/nextjs.svg" alt="nexjs" width={48} height={48}/>
                     </li>
                     <li className={`${styles.badge} ${styles.badgeJava}`}>
