@@ -1,11 +1,14 @@
+"use client";
+import { usePathname } from "next/navigation";
 
 import type { ComponentType, SVGProps } from "react";
-import styles from "./Navbar.module.css";
+import styles from "@/components/Navbar/Navbar.module.css";
 import UserIcon from "@/components/Icons/UserIcon";
 import ProjectsIcon from "@/components/Icons/ProjectsIcon";
 import SkillsIcon from "@/components/Icons/SkillsIcon";
 import ContactIcon from "@/components/Icons/ContactIcon";
-import HomeIcon from "../Icons/HomeIcon";
+import HomeIcon from "@/components/Icons/HomeIcon";
+import Logo from "@/components/Logo/Logo";
 
 type NavItem = {
   label: string;
@@ -23,14 +26,17 @@ const navItems: NavItem[] = [
 ];
 
 export default function Navbar() {
+  const pathname = usePathname();
   return (
+
     <nav className={styles.nav} aria-label="Navegação principal">
+      <Logo />
       <ul className={styles.ul}>
         {navItems.map((item) => {
           const Icone = item.icon;
           return (
             <li key={item.href}>
-              <a href={item.href} className={styles.link}>
+              <a href={item.href} className={pathname === item.href ? `${styles.link} ${styles.ativo}` : styles.link}>
                 <Icone className={styles.lucide} />
                 <span className={styles.span}>{item.label}</span>
               </a>

@@ -35,8 +35,8 @@ Depois, abra http://localhost:3000 no navegador.
 |---|---|
 | `/` | Início |
 | `/sobre` | Sobre Mim |
-| `/projetos` | Projetos |
-| `/habilidades` | Habilidades |
+| `/projeto` | Projetos |
+| `/habilidade` | Habilidades |
 | `/contato` | Contato |
 
 > O conteúdo das páginas ainda é provisório.
@@ -44,19 +44,23 @@ Depois, abra http://localhost:3000 no navegador.
 ## Estrutura de pastas
 
 ```
-src/
-├── app/                 # rotas (uma pasta por página) e layout
-│   ├── sobre/
-│   ├── projetos/
-│   ├── habilidades/
-│   └── contato/
-└── components/
-    ├── Icons/           # componente base Icon e ícones SVG
-    ├── Navbar/          # barra de navegação (componente + CSS Module)
-    └── Sobre/
-    └── Projetos/
-    └── Habilidades/
-    └── Contato/
+    src/
+    ├── app/                 # rotas (uma pasta por página) e layout
+    │   ├── sobre/
+    │   ├── projetos/
+    │   ├── habilidades/
+    │   └── contato/
+    └── components/
+        ├── Icons/           # componente base Icon e ícones SVG
+        ├── Navbar/          # barra de navegação (componente + CSS Module)
+        └── Sobre/
+        └── Projetos/
+        └── Habilidades/
+        └── Contato/
+        ├── Logo/            # logo JF em SVG (componente + CSS Module)
+├── public/
+│   ├── eu.png               # foto com fundo transparente
+│   └── icons/               # selos de tecnologias (SVG)    
 ```
 
 ## Navegação
@@ -65,6 +69,15 @@ src/
 - Embaixo no celular e no topo a partir de 768px
 - Só ícones no celular; ícone e texto no desktop
 - Texto acessível para leitores de tela no celular
+- Logo JF em SVG com nome em gradiente; no celular, só o símbolo
+- Tema dark e fontes futuristas (Orbitron nos títulos e links, Space Grotesk no texto)
+
+## Página inicial (Home)
+- Hero com nome em degradê, cargo e botões (Ver Projetos, GitHub, LinkedIn)
+- Foto com fundo transparente e selos flutuantes de tecnologias (Next.js, Java, Python, HTML) em ciclo de animação: juntam no centro, espalham e flutuam
+- Frase de efeito centralizada
+- Fundo futurista global (nebulosa roxa/azul + grade holográfica), herdado por todas as páginas
+- Favicon JF em degradê roxo
 
 ## Fluxo de trabalho
 
@@ -79,8 +92,10 @@ src/
 - [x] Estrutura inicial do projeto
 - [x] Quadro no GitHub Projects
 - [x] Navegação entre páginas (navbar responsiva com ícones)
-- [ ] Navbar: item ativo e efeito de vidro
-- [ ] Conteúdo das páginas: Início, Sobre Mim, Projetos, Habilidades e Contato
+- [x] Logo JF, tema dark e fontes futuristas
+- [x] Navbar: item ativo e efeito de vidro
+- [x] Página inicial (Home) com foto, selos animados e fundo futurista
+- [ ] Conteúdo das páginas: Sobre Mim, Projetos, Habilidades e Contato
 - [ ] Integração com a API do GitHub
 - [ ] Deploy
 - [ ] Otimização de performance (Lighthouse)

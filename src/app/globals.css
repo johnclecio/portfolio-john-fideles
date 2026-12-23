@@ -1,13 +1,16 @@
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f8f7fc;
+  --foreground: #171321;
   --navbar-height: 96px;
+  --roxo: #7c3aed;
+  --azul: #2563eb;
+  --rosa: #db2777;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #db4848;
-    --foreground: #ededed;
+    --background: #070510;
+    --foreground: #ededf5;
   }
 }
 
@@ -27,9 +30,35 @@ body {
   flex-direction: column;
   color: var(--foreground);
   background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--fonte-texto), Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background:
+    radial-gradient(600px circle at 15% 20%, rgba(124, 58, 237, 0.35), transparent 60%),
+    radial-gradient(700px circle at 85% 80%, rgba(37, 99, 235, 0.30), transparent 60%),
+    radial-gradient(500px circle at 70% 15%, rgba(219, 39, 119, 0.18), transparent 60%);
+}
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(168, 85, 247, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(168, 85, 247, 0.07) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at center, black 40%, transparent 85%);
+}
+h1, h2, h3 {
+  font-family: var(--fonte-titulo), sans-serif;
 }
 
 * {

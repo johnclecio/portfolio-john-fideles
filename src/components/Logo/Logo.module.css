@@ -1,0 +1,44 @@
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--fonte-titulo), sans-serif;
+}
+
+.nome {
+  display: none;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.sobrenome {
+  background: linear-gradient(90deg, #7c3aed, #2563eb);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: bold;
+}
+
+.icone {
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(135deg, #1e1b4b, #090411);
+  border-radius: 12px;
+  animation: brilho 2.4s ease-in-out infinite;
+}
+
+@keyframes brilho {
+  0%, 100% { filter: drop-shadow(0 0 4px rgba(168, 85, 247, 0.35)); }
+  50% { filter: drop-shadow(0 0 10px rgba(168, 85, 247, 0.75)); }
+}
+
+@media (min-width: 768px) {
+  .nome {
+    display: flex;
+  }
+
+  .icone {
+    width: 40px;
+    height: 40px;
+  }
+}
