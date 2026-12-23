@@ -2,6 +2,7 @@
 import Link from "next/link";
 import styles from "./page.module.css";
 import Image from 'next/image';
+import JanelaCodigo from "@/components/JanelaCodigo/JanelaCodigo";
 
 export default function Home() {
   return (
@@ -26,8 +27,14 @@ export default function Home() {
                     </Link>
                 </div>
             </div>
+                
             <div className={styles.heroCenter}>
-                <Image className={styles.heroPerfil} src="/eu.png" alt="John Fideles de terno" width={369} height={1232} />
+                <div className={styles.janelaFundo}>
+                    <JanelaCodigo />
+                </div>
+                <div className={styles.arco}>
+                     <Image className={styles.heroPerfil} src="/eu-arco.png" alt="John Fideles de terno" width={570} height={950} />
+                </div>
                 <ul>
                     <li className={`${styles.badge} ${styles.badgeNext}`}>
                         <Image src="/icons/nextjs.svg" alt="nexjs" width={48} height={48}/>
@@ -43,6 +50,7 @@ export default function Home() {
                     </li>
                     
                 </ul>
+                <div className={styles.seloCodigo} aria-hidden="true">&lt;/&gt;</div>
                
             </div>
              <div className={styles.heroRight}>

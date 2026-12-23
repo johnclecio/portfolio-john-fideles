@@ -1,0 +1,52 @@
+.janela {
+  border-radius: 16px;
+  background: rgba(13, 10, 31, 0.85);
+  border: 1px solid rgba(168, 85, 247, 0.35);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5), 0 0 40px rgba(124, 58, 237, 0.25);
+  backdrop-filter: blur(12px);
+  overflow: hidden;
+  max-width: 520px;
+  width: 100%;
+}
+
+.barra {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(168, 85, 247, 0.2);
+}
+
+.bolinhaVermelha, .bolinhaAmarela, .bolinhaVerde {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+.bolinhaVermelha { background: #ff5f57; }
+.bolinhaAmarela { background: #febc2e; }
+.bolinhaVerde { background: #28c840; }
+
+.arquivo {
+  margin-left: 12px;
+  color: #a5b4fc;
+  font-size: 0.85rem;
+}
+
+.codigo {
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: clamp(0.72rem, 3.4vw, 0.9rem);
+  padding: 20px;
+  overflow-x: auto;
+  line-height: 1.7;
+  color: #e0e7ff;
+}
+
+.rodape {
+  display: flex;
+  gap: 16px;
+  padding: 8px 16px;
+  border-top: 1px solid rgba(168, 85, 247, 0.2);
+  color: #818cf8;
+  font-size: 0.75rem;
+}
