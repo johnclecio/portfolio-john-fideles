@@ -53,14 +53,16 @@ Depois, abra http://localhost:3000 no navegador.
     └── components/
         ├── Icons/           # componente base Icon e ícones SVG
         ├── Navbar/          # barra de navegação (componente + CSS Module)
-        └── Sobre/
-        └── Projetos/
-        └── Habilidades/
-        └── Contato/
+        ├── Sobre/
+        ├── Projetos/
+        ├── Habilidades/
+        ├── Contato/
         ├── Logo/            # logo JF em SVG (componente + CSS Module)
-├── public/
-│   ├── eu.png               # foto com fundo transparente
-│   └── icons/               # selos de tecnologias (SVG)    
+        └── JanelaCodigo/    # janela de código estilo macOS (componente + CSS Module)
+    public/
+    ├── eu.png               # foto com fundo transparente
+    ├── eu-arco.png          # foto em arco da Home
+    └── icons/               # selos de tecnologias (SVG)
 ```
 
 ## Navegação
@@ -74,9 +76,11 @@ Depois, abra http://localhost:3000 no navegador.
 
 ## Página inicial (Home)
 - Hero com nome em degradê, cargo e botões (Ver Projetos, GitHub, LinkedIn)
-- Foto com fundo transparente e selos flutuantes de tecnologias (Next.js, Java, Python, HTML) em ciclo de animação: juntam no centro, espalham e flutuam
+- Foto em arco com borda degradê e selo circular </> no canto
+- Janela de código estilo macOS como fundo atrás da foto, com objeto developer
+- Selos flutuantes de tecnologias (Next.js, Java, Python, HTML) em ciclo de animação: juntam no centro, espalham e flutuam
 - Frase de efeito centralizada
-- Fundo futurista global (nebulosa roxa/azul + grade holográfica), herdado por todas as páginas
+- Fundo futurista global (nebulosa roxa/azul + grade holográfica), herdado por todas  as páginas
 - Favicon JF em degradê roxo
 
 ## Fluxo de trabalho
@@ -94,7 +98,7 @@ Depois, abra http://localhost:3000 no navegador.
 - [x] Navegação entre páginas (navbar responsiva com ícones)
 - [x] Logo JF, tema dark e fontes futuristas
 - [x] Navbar: item ativo e efeito de vidro
-- [x] Página inicial (Home) com foto, selos animados e fundo futurista
+- [x] Página inicial (Home) com foto em arco, selo </>, janela de código, selos animados e fundo futurista
 - [ ] Conteúdo das páginas: Sobre Mim, Projetos, Habilidades e Contato
 - [ ] Integração com a API do GitHub
 - [ ] Deploy
