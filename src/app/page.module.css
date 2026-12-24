@@ -5,7 +5,7 @@
   align-content: center;
   justify-items: center;
   text-align: center;
-  gap: 24px;
+  gap: 48px;
   width: 100%;
   max-width: 1200px;
   margin: 0 auto;
@@ -120,7 +120,7 @@
     display: flex;
     justify-content: center;
     width: fit-content;
-    margin: 0 auto;
+    margin-top: 150px;
   }
   .heroPerfil{
     width: min(300px, 80vw);
@@ -152,13 +152,68 @@
 .badgePython { bottom: 22%; left: 4%;  --dx: 90px;  --dy: -160px; }
 .badgeHtml   { bottom: 8%;  right: 4%; --dx: -90px; --dy: -180px; }
 
+
+.arco {
+  position: relative;
+  z-index: 1;
+  width: min(320px, 80vw);
+  aspect-ratio: 3 / 4;
+  border-radius: 999px 999px 24px 24px;
+  background: linear-gradient(180deg, rgba(124, 58, 237, 0.35), rgba(37, 99, 235, 0.15));
+  border: 2px solid rgba(168, 85, 247, 0.6);
+  box-shadow: 0 0 40px rgba(124, 58, 237, 0.45);
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.heroPerfil {
+  width: 72%;
+  height: auto;
+}
+.seloCodigo {
+  position: absolute;
+  bottom: -18px;
+  right: -45px;
+  transform: translateX(-50%);
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--fonte-titulo), monospace;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(135deg, #7c3aed, #2563eb);
+  border: 2px solid rgba(192, 132, 252, 0.8);
+  box-shadow: 0 0 24px rgba(124, 58, 237, 0.6);
+  z-index: 3;
+}
+.janelaFundo {
+  position: absolute;
+  top: -10%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(125%, 94vw);
+  max-width: 520px;
+  opacity: 0.35;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.janelaFundo > * {
+  width: 100%;
+}
+
 @media (min-width: 768px) {
   .mainContent {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     align-items: center;
     justify-items: stretch;
     text-align: left;
-    gap: clamp(16px, 3vw, 40px);
+    gap: clamp(48px, 6vw, 96px);
     padding-inline: 24px;
   }
   .titulo {
@@ -178,5 +233,24 @@
   margin-left: 0;
   padding-left: 0;
 }
+.heroPerfil {
+  width: 280px;
+}
+.arco {
+    width: 360px;
+  }
+
+  .janelaFundo{
+  top: 8%;
+  left: 0%;
+  transform: translate(-50%, -50%) rotate(-0deg);
+  }
+
+  .heroCenter {
+    margin-top: 0;
+    margin-left: auto;
+    margin-right: 50px;
+    transform: translateX(48px);
+  }
  
 }
