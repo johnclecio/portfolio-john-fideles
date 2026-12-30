@@ -3,6 +3,7 @@ import Link from "next/link";
 import styles from "./page.module.css";
 import Image from 'next/image';
 import JanelaCodigo from "@/components/JanelaCodigo/JanelaCodigo";
+import FotoArco from "@/components/FotoArco/FotoArco";
 
 export default function Home() {
   return (
@@ -12,7 +13,7 @@ export default function Home() {
                    <span>John</span>  
                    <span className={styles.tituloSobrenome}>Fideles</span> 
                 </h1>
-                <span className={styles.cargo}>Software Engineering Student</span>
+                <span className={styles.cargo}>Estudante de Engenharia de Software</span>
                 <p className={styles.heroStack}>Desenvolvimento Web &nbsp;•&nbsp; Java &nbsp;•&nbsp; Next.js &nbsp;•&nbsp; Python</p>
 
                 <div className={styles.heroCta}>
@@ -32,9 +33,9 @@ export default function Home() {
                 <div className={styles.janelaFundo}>
                     <JanelaCodigo />
                 </div>
-                <div className={styles.arco}>
-                     <Image className={styles.heroPerfil} src="/eu-arco.png" alt="John Fideles de terno" width={570} height={950} />
-                </div>
+                
+                    <FotoArco src="/eu-arco.png" alt="John Fideles de terno" width={570} height={950} />
+                
                 <ul>
                     <li className={`${styles.badge} ${styles.badgeNext}`}>
                         <Image src="/icons/nextjs.svg" alt="nexjs" width={48} height={48}/>

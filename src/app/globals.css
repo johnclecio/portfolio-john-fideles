@@ -76,14 +76,29 @@ main {
   padding: 24px 20px var(--navbar-height);
 }
 
+
+
+
+
 @media (prefers-color-scheme: dark) {
   html {
     color-scheme: dark;
   }
 }
+
+
+
   @media (min-width: 768px) {
   main {
     padding-top: var(--navbar-height);
     padding-bottom: 0;
+  }
+  .mainContent {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    justify-items: stretch;
+    text-align: left;
+    gap: clamp(48px, 6vw, 96px);
+    padding-inline: 24px;
   }
 }

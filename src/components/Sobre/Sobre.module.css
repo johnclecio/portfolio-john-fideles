@@ -1,0 +1,87 @@
+.mainSobre{
+  display: grid;
+  grid-template-columns: 1fr;
+  align-content: center;
+  justify-items: center;
+  text-align: center;
+  gap: 48px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+  min-height: calc(100dvh - var(--navbar-height));
+
+}
+.mainSobreTitulo {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  min-width: 0;
+}
+
+
+.titulo {
+  position: relative;
+  font-size: clamp(2.6rem, 13vw, 4rem);
+  display: flex;
+  flex-direction: row;
+  line-height: 1.08;
+  gap: 10px;
+}  
+.subTitulo {
+  background: linear-gradient(90deg, var(--rosa), var(--roxo), var(--azul));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-style: italic;
+}
+
+.mainText {
+  color: var(--muted);
+  font-size: .95rem;
+  margin-top: 4px;
+}
+
+.mainTextLegend {
+  color: var(--azul);
+  font-weight: bold;
+}
+.mainSobreSonhos {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 4px;
+  width: 100%;
+}
+
+ @media (min-width: 768px){
+    .mainSobre {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    align-items: center;
+    justify-items: stretch;
+    text-align: left;
+    gap: clamp(48px, 6vw, 96px);
+  }
+  .mainSobreFoto {
+    display: flex;
+    justify-content: flex-end;
+  }
+    .onda{
+        width: min(82%, 890px);
+    }
+    .titulo{
+         font-size: clamp(3.5rem, 6vw, 5.5rem);
+    }
+    .mainText { max-width: 560px; font-size: 1.05rem; }
+
+    .mainSobreTitulo {
+  align-items: flex-start;
+}
+.mainSobreSonhos {
+  align-items: flex-start;
+  text-align: left;
+}
+
+ }
