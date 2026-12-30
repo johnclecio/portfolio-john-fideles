@@ -44,12 +44,6 @@ Depois, abra http://localhost:3000 no navegador.
 ## Estrutura de pastas
 
 ```
-    src/
-    ├── app/                 # rotas (uma pasta por página) e layout
-    │   ├── sobre/
-    │   ├── projetos/
-    │   ├── habilidades/
-    │   └── contato/
     └── components/
         ├── Icons/           # componente base Icon e ícones SVG
         ├── Navbar/          # barra de navegação (componente + CSS Module)
@@ -58,10 +52,12 @@ Depois, abra http://localhost:3000 no navegador.
         ├── Habilidades/
         ├── Contato/
         ├── Logo/            # logo JF em SVG (componente + CSS Module)
-        └── JanelaCodigo/    # janela de código estilo macOS (componente + CSS Module)
+        ├── JanelaCodigo/    # janela de código estilo macOS (componente + CSS Module)
+        └── FotoArco/        # foto em arco reutilizável, recebe a foto por props
     public/
     ├── eu.png               # foto com fundo transparente
     ├── eu-arco.png          # foto em arco da Home
+    ├── sobre.webp           # foto de braços cruzados do Sobre Mim, fundo transparente
     └── icons/               # selos de tecnologias (SVG)
 ```
 
@@ -83,6 +79,13 @@ Depois, abra http://localhost:3000 no navegador.
 - Fundo futurista global (nebulosa roxa/azul + grade holográfica), herdado por todas  as páginas
 - Favicon JF em degradê roxo
 
+## Página Sobre Mim (em andamento)
+- Título com palavra em degradê e sublinhado em onda SVG nas cores do tema
+- Frase de apresentação com destaque em azul
+- Foto de braços cruzados em arco, usando o componente FotoArco (o mesmo da Home, com foto própria via props)
+- Layout em grid: texto à esquerda e foto à direita no desktop, empilhado no celular
+- Seção Sonhos profissionais iniciada
+
 ## Fluxo de trabalho
 
 - `main`: versão estável, de onde sai o deploy
@@ -98,8 +101,11 @@ Depois, abra http://localhost:3000 no navegador.
 - [x] Navegação entre páginas (navbar responsiva com ícones)
 - [x] Logo JF, tema dark e fontes futuristas
 - [x] Navbar: item ativo e efeito de vidro
-- [x] Página inicial (Home) com foto em arco, selo </>, janela de código, selos animados e fundo futurista
+- [x] Foto em arco com borda degradê e selo circular </> no canto, via componente reutilizável FotoArco
 - [ ] Conteúdo das páginas: Sobre Mim, Projetos, Habilidades e Contato
 - [ ] Integração com a API do GitHub
 - [ ] Deploy
 - [ ] Otimização de performance (Lighthouse)
+
+- [ ] Conteúdo do Sobre Mim (em andamento: abertura, foto e seção de sonhos)
+- [ ] Conteúdo das páginas: Projetos, Habilidades e Contato
